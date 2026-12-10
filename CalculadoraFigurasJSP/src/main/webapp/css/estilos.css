@@ -1,0 +1,176 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.contenedor {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 1.6rem;
+    color: #1a365d;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.instrucciones {
+    font-size: 0.95rem;
+    color: #4a5568;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.guia-rapida {
+    background-color: #ebf8ff;
+    border-left: 4px solid #3182ce;
+    padding: 12px 15px 12px 30px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    color: #2c5282;
+}
+
+.guia-rapida li {
+    margin-bottom: 4px;
+}
+
+.grupo-campos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #2d3748;
+    font-size: 0.9rem;
+}
+
+.campo input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: #3182ce;
+}
+
+.botones {
+    display: flex;
+    gap: 10px;
+}
+
+button, .btn-volver {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.btn-calcular {
+    background-color: #2b6cb0;
+    color: white;
+}
+
+.btn-calcular:hover {
+    background-color: #2c5282;
+}
+
+.btn-limpiar {
+    background-color: #e2e8f0;
+    color: #4a5568;
+}
+
+.btn-limpiar:hover {
+    background-color: #cbd5e0;
+}
+
+.tarjeta-resultado {
+    background-color: #f7fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.tarjeta-resultado h2 {
+    font-size: 1.25rem;
+    color: #2d3748;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #edf2f7;
+    padding-bottom: 8px;
+}
+
+.destacado {
+    color: #2b6cb0;
+}
+
+.datos-calculados ul {
+    list-style: none;
+}
+
+.datos-calculados li {
+    padding: 8px 0;
+    border-bottom: 1px solid #edf2f7;
+    font-size: 1rem;
+}
+
+.datos-calculados li:last-child {
+    border-bottom: none;
+}
+
+.alerta-error {
+    background-color: #fff5f5;
+    border-left: 4px solid #e53e3e;
+    color: #c53030;
+    padding: 15px;
+    border-radius: 4px;
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+.acciones-pie {
+    margin-top: 25px;
+    display: flex;
+}
+
+.btn-volver {
+    background-color: #3182ce;
+    color: white;
+}
+
+.btn-volver:hover {
+    background-color: #2b6cb0;
+}
